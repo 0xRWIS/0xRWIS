@@ -16,7 +16,7 @@
 
 <div align="center">
     <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=javascript,react,css,tailwindcss,html,express,nodejs,mysql,vscode" />
+        <img src="https://skillicons.dev/icons?i=javascript,react,css,tailwindcss,html,express,nodejs,mysql,vite,vscode" />
     </a>
 </div>
 
