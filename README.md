@@ -16,13 +16,13 @@
 
 <div align="center">
     <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=typescript,javascript,react,css,tailwindcss,html,express,nodejs,mysql,vite,vscode" />
+        <img src="https://skillicons.dev/icons?i=typescript,javascript,react,css,tailwindcss,html,express,nodejs,mysql,postgres,vite,vscode" />
     </a>
 </div>
 
 
 
-### <div align="center">Other</div>
+
 <div align="center">
   <a href="https://skillicons.dev">
         <img src="https://skillicons.dev/icons?i=c,powershell,laravel,php,linux,arch" />
